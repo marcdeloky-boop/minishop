@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MiniShop, votre boutique en ligne d'accessoires high-tech : casques, écouteurs, montres connectées, chargeurs et sacs."
+    />
+    <title>MiniShop | Accueil</title>
+    <link rel="icon" herf="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="components.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <link rel="stylesheet" href="animation.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img
+          src="asset/assets/img/logo/logo-white.svg"
+          alt="MiniShop"
+          width="160"
+        />
+      </div>
+
+      <nav class="nav-bar">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="panier.html">Panier (<span id="cart-count">0</span>)</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Bienvenue dans notre boutique</h1>
+          <p>Découvrez nos accessoires aux meilleurs prix</p>
+          <a href="catalogue.html" class="btn">Voir le catalogue</a>
+        </div>
+        <div class="hero-image">
+          <img
+            src="asset/assets/img/produits/hero.png"
+            alt="Accessoires électroniques MiniShop"
+          />
+        </div>
+      </section>
+
+      <section class="featured-products">
+        <h2>Nos produits vedettes</h2>
+        <p>Découvrez nos meilleurs produits</p>
+
+        <!-- Les cartes sont créées par js/accueil.js -->
+        <div class="products-grid" id="featured-grid">
+          <p>Chargement des produits...</p>
+        </div>
+      </section>
+
+      <section class="categories">
+        <h2>Nos catégories</h2>
+        <p>Découvrez nos différentes catégories</p>
+
+        <div class="categories-container">
+          <a href="catalogue.html?categorie=audio">
+            <img
+              src="asset/assets/img/produits/Casque-Bluetooth.jpg"
+              alt="Casques et écouteurs"
+            />
+            <h3>Audio</h3>
+            <p>Casques et écouteurs</p>
+          </a>
+
+          <a href="catalogue.html?categorie=accessoires">
+            <img
+              src="asset/assets/img/categories/accessoires.jpg"
+              alt="Chargeurs et câbles"
+            />
+            <h3>Accessoires</h3>
+            <p>Chargeurs et câbles</p>
+          </a>
+
+          <a href="catalogue.html?categorie=montres">
+            <img
+              src="asset/assets/img/categories/montres.jpg"
+              alt="Montres connectées"
+            />
+            <h3>Montres</h3>
+            <p>Montres connectées</p>
+          </a>
+
+          <a href="catalogue.html?categorie=sacs">
+            <img
+              src="asset/assets/img/categories/sacs.jpg"
+              alt="Sacs et accessoires"
+            />
+            <h3>Sacs</h3>
+            <p>Sacs et accessoires</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="engagements">
+        <h2>Nos engagements</h2>
+        <ul class="engagements-list">
+          <li>
+            <h3>Livraison rapide</h3>
+            <p>Recevez vos commandes à Abidjan en quelques jours.</p>
+          </li>
+          <li>
+            <h3>Paiement sécurisé</h3>
+            <p>Payez à la livraison ou par Mobile Money en toute confiance.</p>
+          </li>
+          <li>
+            <h3>Retour sous 7 jours</h3>
+            <p>Un souci avec votre produit ? Retournez-le sous 7 jours.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div>
+          <h2>MiniShop</h2>
+          <p>Votre boutique high-tech préférée.</p>
+        </div>
+
+        <div>
+          <h3>Navigation</h3>
+          <a href="index.html">Accueil</a>
+          <a href="catalogue.html">Catalogue</a>
+          <a href="panier.html">Panier</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+          <h3>Nous contacter</h3>
+          <p>Abidjan, Côte d'Ivoire</p>
+          <p>Téléphone : 05 00 45 24 00</p>
+        </div>
+
+        <div>
+          <h3>Nos réseaux sociaux</h3>
+          <a href="#">Facebook</a>
+          <a href="#">WhatsApp</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+
+      <p class="copyright">© 2026 MiniShop. Tous droits réservés.</p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/accueil.js"></script>
+  </body>
+</html>
