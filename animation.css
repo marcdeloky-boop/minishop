@@ -1,0 +1,349 @@
+
+/* ---------- Design : éléments toujours actifs ---------- */
+::selection {
+  color: var(--color-on-dark);
+  background: var(--color-accent);
+}
+
+/* En-tête collé en haut de la page */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: box-shadow var(--transition);
+}
+
+.header--scrolled {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Petit trait orange sous les titres de section */
+.featured-products h2::after,
+.categories h2::after,
+.engagements h2::after,
+.faq h2::after,
+.contact-info h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  margin-top: 0.5rem;
+  background: var(--color-accent);
+  border-radius: 2px;
+}
+
+/* Héro : dégradé et halo orange */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(194, 65, 12, 0.35), transparent 45%),
+    linear-gradient(135deg, var(--color-ink) 0%, #14456b 100%);
+}
+
+.hero > * {
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -140px;
+  right: -140px;
+  width: 420px;
+  height: 420px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(194, 65, 12, 0.45), transparent 65%);
+  border-radius: 50%;
+}
+
+.hero-image img {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.hero-content .btn::after {
+  content: "→";
+  display: inline-block;
+  margin-left: 0.5rem;
+}
+
+/* Cartes un peu plus légères au repos */
+.product-card {
+  box-shadow: 0 1px 3px rgba(15, 42, 67, 0.08);
+}
+
+/* Compteur du panier */
+#cart-count {
+  display: inline-block;
+}
+
+/* Bas de page : liseré orange */
+.footer {
+  border-top: 3px solid var(--color-accent);
+}
+
+/* ==========================================================
+   Animations (seulement si les mouvements ne sont pas réduits)
+   ========================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  /* ---------- Images clés ---------- */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-12px);
+    }
+  }
+
+  @keyframes glow {
+    from {
+      opacity: 0.6;
+      transform: scale(1);
+    }
+
+    to {
+      opacity: 1;
+      transform: scale(1.25);
+    }
+  }
+
+  @keyframes bump {
+    0% {
+      transform: scale(1);
+    }
+
+    40% {
+      transform: scale(1.6);
+    }
+
+    100% {
+      transform: scale(1);
+    }
+  }
+
+  @keyframes dropDown {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* ---------- Chargement de la page ---------- */
+  main {
+    animation: fadeIn 0.5s ease;
+  }
+
+  .hero::before {
+    animation: glow 8s ease-in-out infinite alternate;
+  }
+
+  .hero-content > * {
+    animation: fadeUp 0.7s ease backwards;
+  }
+
+  .hero-content > :nth-child(2) {
+    animation-delay: 0.1s;
+  }
+
+  .hero-content > :nth-child(3) {
+    animation-delay: 0.2s;
+  }
+
+  .hero-image {
+    animation: fadeUp 0.8s ease 0.2s backwards;
+  }
+
+  .hero-image img {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  /* Cartes produits : apparition douce */
+  .products-grid > .product-card {
+    animation: fadeUp 0.45s ease backwards;
+  }
+
+  .catalogue .products-grid > .product-card {
+    animation: fadeIn 0.3s ease;
+  }
+
+  .products-grid > .product-card:nth-child(4n + 2) {
+    animation-delay: 0.08s;
+  }
+
+  .products-grid > .product-card:nth-child(4n + 3) {
+    animation-delay: 0.16s;
+  }
+
+  .products-grid > .product-card:nth-child(4n + 4) {
+    animation-delay: 0.24s;
+  }
+
+  /* ---------- Apparition au défilement (js/effets.js) ---------- */
+  .reveal:not(.visible) {
+    opacity: 0;
+  }
+
+  .reveal.visible {
+    animation: fadeUp 0.6s ease backwards;
+  }
+
+  .reveal:nth-child(2).visible {
+    animation-delay: 0.1s;
+  }
+
+  .reveal:nth-child(3).visible {
+    animation-delay: 0.2s;
+  }
+
+  .reveal:nth-child(4).visible {
+    animation-delay: 0.3s;
+  }
+
+  /* ---------- Interactions ---------- */
+  .btn {
+    transition:
+      background var(--transition),
+      border-color var(--transition),
+      color var(--transition),
+      transform var(--transition),
+      box-shadow var(--transition);
+  }
+
+  .btn:active {
+    transform: scale(0.97);
+  }
+
+  .hero-content .btn::after {
+    transition: transform var(--transition);
+  }
+
+  #cart-count.bump {
+    animation: bump 0.4s ease;
+  }
+
+  .header--burger .nav-bar.open {
+    animation: dropDown 0.25s ease;
+  }
+
+  .faq-answer {
+    animation: dropDown 0.25s ease;
+  }
+
+  .success-message {
+    animation: pop 0.3s ease;
+  }
+
+  /* ---------- Survols (souris uniquement) ---------- */
+  @media (hover: hover) {
+    .product-card {
+      transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 28px rgba(15, 42, 67, 0.18);
+    }
+
+    .product-card img {
+      transition: transform 0.4s ease;
+    }
+
+    .product-card:hover img {
+      transform: scale(1.06);
+    }
+
+    .categories-container a {
+      transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+    }
+
+    .categories-container a:hover {
+      transform: translateY(-4px);
+    }
+
+    .categories-container img {
+      transition: transform 0.4s ease;
+    }
+
+    .categories-container a:hover img {
+      transform: scale(1.06);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(15, 42, 67, 0.25);
+    }
+
+    .hero-content .btn:hover::after {
+      transform: translateX(4px);
+    }
+
+    .footer-content a {
+      transition:
+        color var(--transition),
+        transform var(--transition);
+    }
+
+    .footer-content a:hover {
+      transform: translateX(4px);
+    }
+
+    .engagements-list li {
+      transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+    }
+
+    .engagements-list li:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 22px rgba(15, 42, 67, 0.12);
+    }
+  }
+}
