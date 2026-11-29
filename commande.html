@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Finalisez votre commande MiniShop : coordonnées, livraison et paiement."
+    />
+    <title>MiniShop | Commande</title>
+    <link rel="icon" herf="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="components.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <link rel="stylesheet" href="animation.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img
+          src="asset/assets/img/logo/logo-white.svg"
+          alt="MiniShop"
+          width="160"
+        />
+      </div>
+
+      <nav class="nav-bar">
+        <a href="index.html">Accueil</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="panier.html" class="active"
+          >Panier (<span id="cart-count">0</span>)</a
+        >
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="checkout" id="checkout">
+        <h1>Passer la commande</h1>
+        <p>Tous les champs sont obligatoires.</p>
+
+        <div class="checkout-layout">
+          <form id="order-form" class="order-form" novalidate>
+            <fieldset>
+              <legend>Vos coordonnées</legend>
+
+              <div class="form-field">
+                <label for="prenom">Prénom</label>
+                <input
+                  type="text"
+                  id="prenom"
+                  name="prenom"
+                  autocomplete="given-name"
+                  required
+                  aria-describedby="erreur-prenom"
+                />
+                <p class="field-error" id="erreur-prenom"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="nom">Nom</label>
+                <input
+                  type="text"
+                  id="nom"
+                  name="nom"
+                  autocomplete="family-name"
+                  required
+                  aria-describedby="erreur-nom"
+                />
+                <p class="field-error" id="erreur-nom"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-describedby="erreur-email"
+                />
+                <p class="field-error" id="erreur-email"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="telephone">Téléphone (10 chiffres)</label>
+                <input
+                  type="tel"
+                  id="telephone"
+                  name="telephone"
+                  autocomplete="tel"
+                  inputmode="numeric"
+                  required
+                  aria-describedby="erreur-telephone"
+                />
+                <p class="field-error" id="erreur-telephone"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="adresse">Adresse</label>
+                <input
+                  type="text"
+                  id="adresse"
+                  name="adresse"
+                  autocomplete="street-address"
+                  required
+                  aria-describedby="erreur-adresse"
+                />
+                <p class="field-error" id="erreur-adresse"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="ville">Ville</label>
+                <input
+                  type="text"
+                  id="ville"
+                  name="ville"
+                  autocomplete="address-level2"
+                  required
+                  aria-describedby="erreur-ville"
+                />
+                <p class="field-error" id="erreur-ville"></p>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Mode de livraison</legend>
+              <label class="choice">
+                <input type="radio" name="livraison" value="domicile" checked />
+                Livraison à domicile
+              </label>
+              <label class="choice">
+                <input type="radio" name="livraison" value="relais" />
+                Point relais
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Mode de paiement</legend>
+              <label class="choice">
+                <input type="radio" name="paiement" value="livraison" checked />
+                Paiement à la livraison
+              </label>
+              <label class="choice">
+                <input type="radio" name="paiement" value="mobile" />
+                Mobile Money
+              </label>
+              <label class="choice">
+                <input type="radio" name="paiement" value="carte" />
+                Carte bancaire
+              </label>
+            </fieldset>
+
+            <button type="submit" class="btn">Confirmer la commande</button>
+          </form>
+
+          <!-- Rempli par js/commande.js -->
+          <aside
+            class="cart-summary"
+            id="order-summary"
+            aria-label="Récapitulatif de la commande"
+          >
+            <p>Chargement du récapitulatif...</p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Écran de confirmation, rempli par js/commande.js -->
+      <section class="confirmation" id="confirmation" hidden></section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div>
+          <h2>MiniShop</h2>
+          <p>Votre boutique high-tech préférée.</p>
+        </div>
+
+        <div>
+          <h3>Navigation</h3>
+          <a href="index.html">Accueil</a>
+          <a href="catalogue.html">Catalogue</a>
+          <a href="panier.html">Panier</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+          <h3>Nous contacter</h3>
+          <p>Abidjan, Côte d'Ivoire</p>
+          <p>Téléphone : 05 00 45 24 00</p>
+        </div>
+
+        <div>
+          <h3>Nos réseaux sociaux</h3>
+          <a href="#">Facebook</a>
+          <a href="#">WhatsApp</a>
+          <a href="#">TikTok</a>
+        </div>
+      </div>
+
+      <p class="copyright">© 2026 MiniShop. Tous droits réservés.</p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/commande.js"></script>
+  </body>
+</html>
