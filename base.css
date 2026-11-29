@@ -1,0 +1,135 @@
+/* ==========================================================
+   base.css : variables, reset, typographie, utilitaires
+   ========================================================== */
+
+:root {
+  /* Couleurs */
+  --color-ink: #0f2a43;        /* bleu nuit : header, hero, footer */
+  --color-ink-soft: #1c3d5c;
+  --color-accent: #c2410c;     /* orange : boutons, prix (contraste 5:1 avec le blanc) */
+  --color-accent-dark: #9a3412;
+  --color-bg: #ffffff;
+  --color-surface: #f3f6f9;    /* fond des sections alternées */
+  --color-text: #1b2733;
+  --color-text-muted: #55657a;
+  --color-border: #dbe3ec;
+  --color-on-dark: #ffffff;
+  --color-on-dark-muted: #b9c8d9;
+
+  /* Typographie */
+  --font-main: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.75rem;
+  --fs-xxl: 2.25rem;
+
+  /* Espacements */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+
+  /* Divers */
+  --radius: 10px;
+  --radius-sm: 6px;
+  --shadow: 0 6px 18px rgba(15, 42, 67, 0.12);
+  --transition: 0.2s ease;
+  --container: 1200px;
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ---------- Typographie ---------- */
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: var(--fs-xxl);
+}
+
+h2 {
+  font-size: var(--fs-xl);
+}
+
+h3 {
+  font-size: var(--fs-lg);
+}
+
+/* ---------- Accessibilité ---------- */
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none;
+  }
+}
+
+/* ---------- Utilitaires ---------- */
+.container {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
