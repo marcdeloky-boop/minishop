@@ -1,0 +1,214 @@
+[
+  {
+    "id": 1,
+    "nom": "Casque Bluetooth",
+    "categorie": "audio",
+    "prix": 15000,
+    "stock": 12,
+    "vedette": true,
+    "description": "Casque sans fil avec son haute qualité.",
+    "image": "asset/assets/img/produits/casque.4.jpg"
+  },
+  {
+    "id": 2,
+    "nom": "Montre connectée",
+    "categorie": "montres",
+    "prix": 20000,
+    "stock": 8,
+    "vedette": true,
+    "description": "Une montre moderne et intelligente.",
+    "image": "asset/assets/img/produits/montre.3.jpg"
+  },
+  {
+    "id": 3,
+    "nom": "Écouteurs sans fil",
+    "categorie": "audio",
+    "prix": 8000,
+    "stock": 25,
+    "vedette": true,
+    "description": "Profitez de votre musique partout.",
+    "image": "asset/assets/img/produits/ecouteur.3.jpg"
+  },
+  {
+    "id": 4,
+    "nom": "Chargeur rapide",
+    "categorie": "accessoires",
+    "prix": 5000,
+    "stock": 40,
+    "vedette": true,
+    "description": "Rechargez votre téléphone rapidement.",
+    "image": "asset/assets/img/produits/chargeur.4.jpg"
+  },
+  {
+    "id": 5,
+    "nom": "Écouteurs AirTune",
+    "categorie": "audio",
+    "prix": 12000,
+    "stock": 18,
+    "vedette": false,
+    "description": "Écouteurs compacts avec boîtier de recharge.",
+    "image": "asset/assets/img/produits/ecouteurs-airtune.webp"
+  },
+  {
+    "id": 6,
+    "nom": "Enceinte BoomMini",
+    "categorie": "audio",
+    "prix": 14000,
+    "stock": 10,
+    "vedette": false,
+    "description": "Petite enceinte Bluetooth au son puissant.",
+    "image": "asset/assets/img/produits/enceinte-boommini.webp"
+  },
+  {
+    "id": 7,
+    "nom": "Micro StudioLite",
+    "categorie": "audio",
+    "prix": 18000,
+    "stock": 6,
+    "vedette": false,
+    "description": "Micro pour enregistrer vos vidéos et vos podcasts.",
+    "image": "asset/assets/img/produits/micro-studiolite.png"
+  },
+  {
+    "id": 8,
+    "nom": "Bracelet fitness Pulse",
+    "categorie": "montres",
+    "prix": 10000,
+    "stock": 15,
+    "vedette": false,
+    "description": "Suivez vos pas et votre rythme cardiaque.",
+    "image": "asset/assets/img/produits/bracelet-fitness-pulse.jpg"
+  },
+  {
+    "id": 9,
+    "nom": "Batterie externe 20000 mAh",
+    "categorie": "accessoires",
+    "prix": 13000,
+    "stock": 20,
+    "vedette": false,
+    "description": "Rechargez votre téléphone plusieurs fois sans prise.",
+    "image": "asset/assets/img/produits/batterie-externe-20000.jpg"
+  },
+  {
+    "id": 10,
+    "nom": "Câble USB-C tressé",
+    "categorie": "accessoires",
+    "prix": 3000,
+    "stock": 50,
+    "vedette": false,
+    "description": "Câble solide, compatible charge rapide.",
+    "image": "asset/assets/img/produits/cable-usb-c-tresse.jpg"
+  },
+  {
+    "id": 11,
+    "nom": "Support téléphone",
+    "categorie": "accessoires",
+    "prix": 4000,
+    "stock": 30,
+    "vedette": false,
+    "description": "Support réglable pour le bureau ou la voiture.",
+    "image": "asset/assets/img/produits/support-telephone.jpg"
+  },
+  {
+    "id": 12,
+    "nom": "Pochette ordinateur",
+    "categorie": "sacs",
+    "prix": 7000,
+    "stock": 14,
+    "vedette": false,
+    "description": "Protège votre ordinateur portable des chocs et des rayures.",
+    "image": "asset/assets/img/produits/pochette-ordinateur.jpg"
+  },
+  {
+    "id": 13,
+    "nom": "Sac à dos",
+    "categorie": "sacs",
+    "prix": 11000,
+    "stock": 9,
+    "vedette": false,
+    "description": "Sac à dos léger avec compartiment pour ordinateur.",
+    "image": "asset/assets/img/produits/Sac-à-dos.jpg"
+  },
+  {
+    "id": 14,
+    "nom": "Coque de téléphone",
+    "categorie": "accessoires",
+    "prix": 1500,
+    "stock": 45,
+    "vedette": false,
+    "description": "Coque résistante qui protège votre téléphone des chocs.",
+    "image": "asset/assets/img/produits/coque.telephone.jpg"
+  },
+  {
+    "id": 15,
+    "nom": "Manette PS4",
+    "categorie": "accessoires",
+    "prix": "10000",
+    "stock": "8",
+    "vedette": false,
+    "description": "Mannette sans fil pour jouez au jeux.",
+    "image": "asset/assets/img/produits/mannette.ps4.jpg"
+  },
+  {
+    "id": 16,
+    "nom": "Piles",
+    "categorie": "accessoires",
+    "prix": 1500,
+    "stock": 60,
+    "vedette": false,
+    "description": "Piles longue durée pour vos appareils du quotidien.",
+    "image": "asset/assets/img/produits/Piles.jpg"
+  },
+  {
+    "id": 17,
+    "nom": "Télécommande",
+    "categorie": "accessoires",
+    "prix": 1000,
+    "stock": 22,
+    "vedette": false,
+    "description": "Télécommande de remplacement pour votre téléviseur.",
+    "image": "asset/assets/img/produits/telecommande.jpg"
+  },
+  {
+    "id":18,
+    "nom": "sacs essentielle",
+    "categorie": "sacs",
+    "prix": 9000,
+    "stock": 5,
+    "vedette": false,
+    "description": "sacs confortables et leger pour vos cours.",
+    "image": "asset/assets/img/produits/sacs-essentielle.jpg"
+  },
+  {
+    "id": 19,
+    "nom": "mannette ps5",
+    "categorie": "accessoires",
+    "prix": 50000,
+    "stock": 3,
+    "vedette": false,
+    "description": "mannette Original avec autonolie",
+    "image":"asset/assets/img/produits/mannette-ps5.jpg"
+  },
+  {
+    "id": 20,
+    "nom": "Mannette ps5 personaliser",
+    "categorie": "accessoires",
+    "prix": 49000,
+    "stock": 5,
+    "vedette": false,
+    "description": "Excellent mannette pour tous vos jeux",
+    "image": "asset/assets/img/produits/Mannette-ps5-personnalisé.jpg"
+  },
+  {
+    "id": 21,
+    "nom": "mannette-ps5-DualView",
+    "categorie": "accessoires",
+    "prix": 49000,
+    "stock": 6,
+    "vedette": false,
+    "description": "Pour connecter à vos console et pc",
+    "image": "asset/assets/img/produits/mannette-ps5-Dual.jpg"
+  }
+ 
+]
+ 
