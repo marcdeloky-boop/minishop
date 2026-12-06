@@ -2,7 +2,7 @@
 
 Boutique en ligne front-end pour une jeune entreprise ivoirienne qui vend des accessoires high-tech (casques, écouteurs, montres connectées, chargeurs, sacs). Le site fonctionne entièrement dans le navigateur : il n'y a ni serveur ni base de données.
 
-Site en ligne : https://Marc-delokky.github.io/minishop/
+Site en ligne : https://Marc-delokky-boop.github.io/minishop/
 
 Projet réalisé par : Koffi derrik
 
