@@ -157,7 +157,7 @@
     "stock": 60,
     "vedette": false,
     "description": "Piles longue durée pour vos appareils du quotidien.",
-    "image": "asset/assets/img/produits/Piles.jpg"
+    "image": "asset/assets/img/produits/piles.jpg"
   },
   {
     "id": 17,
@@ -197,7 +197,7 @@
     "stock": 5,
     "vedette": false,
     "description": "Excellent mannette pour tous vos jeux",
-    "image": "asset/assets/img/produits/Mannette-ps5-personnalisé.jpg"
+    "image": "asset/assets/img/produits/mannette-ps5-Dual.jpg"
   },
   {
     "id": 21,
